@@ -1,5 +1,10 @@
 import SwiftUI
 
+private enum Defaults {
+    static let progressColorHex = "#0000FF"
+    static let textColorHex = "#000000"
+}
+
 struct CraftDProgressBar: View {
     let text: String
     let textAlign: Alignment
@@ -17,11 +22,11 @@ struct CraftDProgressBar: View {
     ) {
         self.text = properties.text ?? ""
         self.textAlign = properties.textAlign?.alignment ?? .center
-        self.progressColor = properties.progressColor ?? "#0000FF"
+        self.progressColor = properties.progressColor ?? Defaults.progressColorHex
         self.progress = properties.progress ?? 0.0
         self.height = CGFloat(properties.height ?? 0.0)
         self.alignment = properties.alignment ?? .top
-        self.textColor = properties.textColor ?? "#000000"
+        self.textColor = properties.textColor ?? Defaults.textColorHex
         self.spaceBetween = properties.spaceBetween ?? 0.0
         self.listener = listener
     }
