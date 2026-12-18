@@ -443,10 +443,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#optional-colors" class="md-nav__link">
+  <a href="#builder-registration" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Optional colors
+        Builder registration
       </span>
     </span>
   </a>
@@ -670,10 +670,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#optional-colors" class="md-nav__link">
+  <a href="#builder-registration" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Optional colors
+        Builder registration
       </span>
     </span>
   </a>
@@ -783,11 +783,12 @@
 <span class="w">            </span><span class="p">});</span>
 <span class="w">          </span><span class="p">}</span>
 </code></pre></div>
-<h3 id="optional-colors">Optional colors<a class="headerlink" href="#optional-colors" title="Permanent link">&para;</a></h3>
-<p>Missing or invalid <code>textColorHex</code> and <code>backgroundHex</code> values leave the host
-text color and transparent background unchanged. Explicit colors accept RGB
-(<code>#FFF</code>, <code>#FFA500</code>) or ARGB (<code>#80FFA500</code>); six-digit values are opaque.
-<code>CraftDColor.hexToColor</code> returns <code>Color?</code>; callers must allow a null result.</p>
+<h3 id="builder-registration">Builder registration<a class="headerlink" href="#builder-registration" title="Permanent link">&para;</a></h3>
+<p>Use <code>CraftDBuilderManager().add([customBuilder])</code> to install or replace a
+builder by key. Lookup does not mutate the registry, and unknown keys share
+one empty builder. The legacy <code>customBuilders</code> map is still supported and
+takes precedence over <code>add</code>; removing an override restores the registration
+underneath it. Builder key constants are immutable.</p>
 
 
 
