@@ -1,0 +1,12 @@
+name: craftd_example
+publish_to: none
+environment:
+  sdk: '>=2.18.5 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  craftd_widget:
+    path: ../
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
