@@ -789,7 +789,7 @@ we recommend using the <code>@Immutable</code> and <code>@Stable</code> annotati
 <hr />
 <h3 id="1-enable-kotlin-serialization">1. Enable Kotlin Serialization<a class="headerlink" href="#1-enable-kotlin-serialization" title="Permanent link">&para;</a></h3>
 <p>In your <strong>root build.gradle.kts</strong>, add the Kotlin serialization plugin (version <strong>2.2.21</strong> or higher):</p>
-<div class="highlight"><pre><span></span><code>id(&quot;org.jetbrains.kotlin.plugin.serialization&quot;) version &quot;2.2.21&quot;
+<div class="highlight"><pre><span></span><code>id("org.jetbrains.kotlin.plugin.serialization") version "2.2.21"
 </code></pre></div>
 <p>In your <strong>module  build.gradle.kts</strong> add</p>
 <div class="highlight"><pre><span></span><code>   implementation(libs.kotlinx.serialization.json)
@@ -801,7 +801,7 @@ we recommend using the <code>@Immutable</code> and <code>@Stable</code> annotati
 <span class="nd">@Immutable</span>
 <span class="nd">@Serializable</span>
 <span class="kd">data</span><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nc">CheckBoxProperties</span><span class="p">(</span>
-<span class="w">    </span><span class="nd">@SerialName</span><span class="p">(</span><span class="s">&quot;text&quot;</span><span class="p">)</span><span class="w"> </span><span class="kd">val</span><span class="w"> </span><span class="nv">text</span><span class="p">:</span><span class="w"> </span><span class="kt">String?</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<span class="w">    </span><span class="nd">@SerialName</span><span class="p">(</span><span class="s">"text"</span><span class="p">)</span><span class="w"> </span><span class="kd">val</span><span class="w"> </span><span class="nv">text</span><span class="p">:</span><span class="w"> </span><span class="kt">String?</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
 <span class="w">    </span><span class="p">...</span><span class="w"> </span><span class="n">define</span><span class="w"> </span><span class="n">your</span><span class="w"> </span><span class="n">properties</span><span class="w"> </span><span class="n">here</span>
 <span class="p">)</span>
 </code></pre></div>
@@ -810,8 +810,8 @@ we recommend using the <code>@Immutable</code> and <code>@Stable</code> annotati
 <p>You can use your component object in dynamic.json inside the sample project <a href="https://github.com/CodandoTV/CraftD/tree/issue-59/convert-to-kmp/android_kmp/app-sample-android">app-sample-android</a> or <a href="https://github.com/CodandoTV/CraftD/tree/issue-59/convert-to-kmp/android_kmp/KMP-Sample">KMP-sample</a>:</p>
 </div>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;CraftDCheckBox&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;value&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CraftDCheckBox"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="err">...</span><span class="w"> </span><span class="err">de</span><span class="kc">f</span><span class="err">i</span><span class="kc">ne</span><span class="w"> </span><span class="err">your</span><span class="w"> </span><span class="err">proper</span><span class="kc">t</span><span class="err">ies</span><span class="w"> </span><span class="err">here</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
@@ -891,17 +891,17 @@ we recommend using the <code>@Immutable</code> and <code>@Stable</code> annotati
 <p><code>CraftDImage</code> is a built-in component for rendering remote images via Server Driven UI. It requires an injected <code>imageLoader</code> so the consuming app chooses the image library.</p>
 <h3 id="json-payload">JSON payload<a class="headerlink" href="#json-payload" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;CraftDImage&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;value&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://example.com/photo.jpg&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;contentScale&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;CROP&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;contentDescription&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;A description for accessibility&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;actionProperties&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;deeplink&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;myapp://detail/1&quot;</span><span class="p">,</span>
-<span class="w">      </span><span class="nt">&quot;analytics&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="nt">&quot;category&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;image&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">&quot;action&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;tap&quot;</span><span class="p">,</span>
-<span class="w">        </span><span class="nt">&quot;label&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;banner&quot;</span>
+<span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CraftDImage"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/photo.jpg"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"contentScale"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CROP"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"contentDescription"</span><span class="p">:</span><span class="w"> </span><span class="s2">"A description for accessibility"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"actionProperties"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"deeplink"</span><span class="p">:</span><span class="w"> </span><span class="s2">"myapp://detail/1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"analytics"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"category"</span><span class="p">:</span><span class="w"> </span><span class="s2">"image"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tap"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"label"</span><span class="p">:</span><span class="w"> </span><span class="s2">"banner"</span>
 <span class="w">      </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
@@ -911,7 +911,7 @@ we recommend using the <code>@Immutable</code> and <code>@Stable</code> annotati
 <h3 id="registering-the-builder-with-coil">Registering the builder (with Coil)<a class="headerlink" href="#registering-the-builder-with-coil" title="Permanent link">&para;</a></h3>
 <p><code>CraftDImageBuilder</code> is <strong>not</strong> pre-registered in <code>CraftDBuilderManager</code> because it requires an <code>imageLoader</code> lambda injected by the consumer.</p>
 <div class="highlight"><pre><span></span><code><span class="c1">// build.gradle.kts</span>
-<span class="n">implementation</span><span class="p">(</span><span class="s">&quot;io.coil-kt:coil-compose:2.6.0&quot;</span><span class="p">)</span>
+<span class="n">implementation</span><span class="p">(</span><span class="s">"io.coil-kt:coil-compose:2.6.0"</span><span class="p">)</span>
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><span class="nd">@Composable</span>
 <span class="kd">fun</span><span class="w"> </span><span class="nf">InitialScreen</span><span class="p">(</span><span class="n">vm</span><span class="p">:</span><span class="w"> </span><span class="n">SampleViewModel</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>

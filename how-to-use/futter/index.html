@@ -393,6 +393,23 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Flutter
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="././" class="md-nav__link md-nav__link--active">
         
   
@@ -408,6 +425,37 @@
   
 
       </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#optional-colors" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Optional colors
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -598,6 +646,11 @@
                       
                     
                     
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
                   
                   <div class="md-sidebar__inner">
                     
@@ -609,6 +662,25 @@
   
     
   
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#optional-colors" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Optional colors
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -644,9 +716,9 @@
 <li>Add your Component json object in <code>Dymanic.json</code></li>
 </ul>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;CraftDBbutton&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;value&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">         </span><span class="nt">&quot;text&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Knife&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CraftDBbutton"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">         </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Knife"</span><span class="p">,</span>
 <span class="w">     </span><span class="err">...</span><span class="w"> </span><span class="err">place</span><span class="w"> </span><span class="err">your</span><span class="w"> </span><span class="err">proper</span><span class="kc">t</span><span class="err">ies</span>
 <span class="w">     </span><span class="p">}</span>
 <span class="w"> </span><span class="p">}</span>
@@ -685,12 +757,12 @@
 <span class="w">    </span><span class="nd">@override</span>
 <span class="w">    </span><span class="n">ButtonProperties</span><span class="w"> </span><span class="n">fromJson</span><span class="p">(</span><span class="n">properties</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">ButtonProperties</span><span class="p">(</span>
-<span class="w">            </span><span class="nl">text:</span><span class="w"> </span><span class="n">properties</span><span class="p">[</span><span class="s2">&quot;text&quot;</span><span class="p">],</span>
+<span class="w">            </span><span class="nl">text:</span><span class="w"> </span><span class="n">properties</span><span class="p">[</span><span class="s2">"text"</span><span class="p">],</span>
 <span class="w">            </span><span class="c1">//... rest of tour code</span>
 <span class="w">        </span><span class="p">)</span>
 <span class="w">    </span><span class="p">}</span>
 
-<span class="w">    </span><span class="kd">static</span><span class="w"> </span><span class="kt">String</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;CraftDButton&quot;</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">static</span><span class="w"> </span><span class="kt">String</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"CraftDButton"</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div>
 </div>
@@ -705,12 +777,17 @@
 <span class="w">         </span><span class="n">craftDBuilderManager</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">craftdBuilderManager</span><span class="p">,</span>
 <span class="w">         </span><span class="nl">onAction:</span><span class="w"> </span><span class="p">(</span><span class="n">actionProperties</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">            </span><span class="n">print</span><span class="p">(</span>
-<span class="w">                </span><span class="s2">&quot;categoria </span><span class="si">${</span><span class="n">actionProperties</span><span class="p">.</span><span class="n">analyticsProperties</span><span class="o">?</span><span class="p">.</span><span class="n">category</span><span class="si">}</span><span class="s2"> &quot;</span>
-<span class="w">                </span><span class="s2">&quot;label </span><span class="si">${</span><span class="n">actionProperties</span><span class="p">.</span><span class="n">analyticsProperties</span><span class="o">?</span><span class="p">.</span><span class="n">label</span><span class="si">}</span><span class="s2"> - &quot;</span>
-<span class="w">                </span><span class="s2">&quot;track </span><span class="si">${</span><span class="n">actionProperties</span><span class="p">.</span><span class="n">analyticsProperties</span><span class="o">?</span><span class="p">.</span><span class="n">track</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">);</span>
+<span class="w">                </span><span class="s2">"categoria </span><span class="si">${</span><span class="n">actionProperties</span><span class="p">.</span><span class="n">analyticsProperties</span><span class="o">?</span><span class="p">.</span><span class="n">category</span><span class="si">}</span><span class="s2"> "</span>
+<span class="w">                </span><span class="s2">"label </span><span class="si">${</span><span class="n">actionProperties</span><span class="p">.</span><span class="n">analyticsProperties</span><span class="o">?</span><span class="p">.</span><span class="n">label</span><span class="si">}</span><span class="s2"> - "</span>
+<span class="w">                </span><span class="s2">"track </span><span class="si">${</span><span class="n">actionProperties</span><span class="p">.</span><span class="n">analyticsProperties</span><span class="o">?</span><span class="p">.</span><span class="n">track</span><span class="si">}</span><span class="s2">"</span><span class="p">);</span>
 <span class="w">            </span><span class="p">});</span>
 <span class="w">          </span><span class="p">}</span>
 </code></pre></div>
+<h3 id="optional-colors">Optional colors<a class="headerlink" href="#optional-colors" title="Permanent link">&para;</a></h3>
+<p>Missing or invalid <code>textColorHex</code> and <code>backgroundHex</code> values leave the host
+text color and transparent background unchanged. Explicit colors accept RGB
+(<code>#FFF</code>, <code>#FFA500</code>) or ARGB (<code>#80FFA500</code>); six-digit values are opaque.
+<code>CraftDColor.hexToColor</code> returns <code>Color?</code>; callers must allow a null result.</p>
 
 
 

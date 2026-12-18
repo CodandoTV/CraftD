@@ -758,17 +758,17 @@
 <ul>
 <li>Add in a xml that you want to use</li>
 </ul>
-<div class="highlight"><pre><span></span><code><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
-<span class="nt">&lt;androidx.constraintlayout.widget.ConstraintLayout</span><span class="w"> </span><span class="na">xmlns:app=</span><span class="s">&quot;http://schemas.android.com/apk/res-auto&quot;</span>
-<span class="w">    </span><span class="na">xmlns:android=</span><span class="s">&quot;http://schemas.android.com/apk/res/android&quot;</span>
-<span class="w">    </span><span class="na">android:layout_height=</span><span class="s">&quot;match_parent&quot;</span>
-<span class="w">    </span><span class="na">android:layout_width=</span><span class="s">&quot;match_parent&quot;</span><span class="nt">&gt;</span>
+<div class="highlight"><pre><span></span><code><span class="cp">&lt;?xml version="1.0" encoding="utf-8"?&gt;</span>
+<span class="nt">&lt;androidx.constraintlayout.widget.ConstraintLayout</span><span class="w"> </span><span class="na">xmlns:app=</span><span class="s">"http://schemas.android.com/apk/res-auto"</span>
+<span class="w">    </span><span class="na">xmlns:android=</span><span class="s">"http://schemas.android.com/apk/res/android"</span>
+<span class="w">    </span><span class="na">android:layout_height=</span><span class="s">"match_parent"</span>
+<span class="w">    </span><span class="na">android:layout_width=</span><span class="s">"match_parent"</span><span class="nt">&gt;</span>
 
 <span class="w">    </span><span class="nt">&lt;androidx.recyclerview.widget.RecyclerView</span>
-<span class="w">        </span><span class="na">android:id=</span><span class="s">&quot;@+id/recycler&quot;</span>
-<span class="w">        </span><span class="na">android:layout_height=</span><span class="s">&quot;match_parent&quot;</span>
-<span class="w">        </span><span class="na">android:layout_width=</span><span class="s">&quot;match_parent&quot;</span>
-<span class="w">        </span><span class="na">app:layoutManager=</span><span class="s">&quot;androidx.recyclerview.widget.LinearLayoutManager&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">        </span><span class="na">android:id=</span><span class="s">"@+id/recycler"</span>
+<span class="w">        </span><span class="na">android:layout_height=</span><span class="s">"match_parent"</span>
+<span class="w">        </span><span class="na">android:layout_width=</span><span class="s">"match_parent"</span>
+<span class="w">        </span><span class="na">app:layoutManager=</span><span class="s">"androidx.recyclerview.widget.LinearLayoutManager"</span><span class="w"> </span><span class="nt">/&gt;</span>
 
 <span class="nt">&lt;/androidx.constraintlayout.widget.ConstraintLayout&gt;</span>
 </code></pre></div>
@@ -785,7 +785,7 @@
 <ul>
 <li>In your <code>Activity</code>/<code>Fragment</code> connect the Dynamic to the adapter in xml</li>
 </ul>
-<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="kd">override</span><span class="w"> </span><span class="kd">fun</span><span class="w"> </span><span class="nf">onCreate</span><span class="p">(</span><span class="n">savedInstanceState</span><span class="p">:</span><span class="w"> </span><span class="n">Bundle?)</span><span class="w"> </span><span class="p">{</span>
+<div class="highlight"><pre><span></span><code><span class="w">  </span><span class="kd">override</span><span class="w"> </span><span class="kd">fun</span><span class="w"> </span><span class="nf">onCreate</span><span class="p">(</span><span class="n">savedInstanceState</span><span class="p">:</span><span class="w"> </span><span class="n">Bundle?</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="k">super</span><span class="p">.</span><span class="na">onCreate</span><span class="p">(</span><span class="n">savedInstanceState</span><span class="p">)</span>
 <span class="w">        </span><span class="n">binding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ActivityDynamicComponentBinding</span><span class="p">.</span><span class="na">inflate</span><span class="p">(</span><span class="n">layoutInflater</span><span class="p">)</span>
 <span class="w">        </span><span class="n">setContentView</span><span class="p">(</span><span class="n">binding</span><span class="p">.</span><span class="na">root</span><span class="p">)</span>
@@ -799,16 +799,16 @@
 </ul>
 <div class="highlight"><pre><span></span><code><span class="nd">@JsonIgnoreProperties</span><span class="p">(</span><span class="n">ignoreUnknown</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">)</span>
 <span class="kd">data</span><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nc">TextProperties</span><span class="p">(</span>
-<span class="w">    </span><span class="nd">@JsonProperty</span><span class="p">(</span><span class="s">&quot;xxx&quot;</span><span class="p">)</span><span class="w"> </span><span class="kd">val</span><span class="w"> </span><span class="nv">myProperties1</span><span class="p">:</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span>
-<span class="w">    </span><span class="nd">@JsonProperty</span><span class="p">(</span><span class="s">&quot;xxx&quot;</span><span class="p">)</span><span class="w"> </span><span class="kd">val</span><span class="w"> </span><span class="nv">myProperties2</span><span class="p">:</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span>
+<span class="w">    </span><span class="nd">@JsonProperty</span><span class="p">(</span><span class="s">"xxx"</span><span class="p">)</span><span class="w"> </span><span class="kd">val</span><span class="w"> </span><span class="nv">myProperties1</span><span class="p">:</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span>
+<span class="w">    </span><span class="nd">@JsonProperty</span><span class="p">(</span><span class="s">"xxx"</span><span class="p">)</span><span class="w"> </span><span class="kd">val</span><span class="w"> </span><span class="nv">myProperties2</span><span class="p">:</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span>
 <span class="p">)</span>
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">View Renderds</p>
 </div>
 <p>Create object ViewRenders of according with your components for example:</p>
-<div class="highlight"><pre><span></span><code><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nc">MyComponentRender</span><span class="p">(</span><span class="kd">override</span><span class="w"> </span><span class="kd">var</span><span class="w"> </span><span class="nv">onClickListener</span><span class="p">:</span><span class="w"> </span><span class="n">CraftDViewListener?)</span>
-<span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">ViewRenderer</span><span class="o">&lt;</span><span class="n">MyComponentRender</span><span class="p">.</span><span class="na">MyHolder</span><span class="o">&gt;</span><span class="p">(</span><span class="s">&quot;Your Key&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Your Identifier&quot;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<div class="highlight"><pre><span></span><code><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nc">MyComponentRender</span><span class="p">(</span><span class="kd">override</span><span class="w"> </span><span class="kd">var</span><span class="w"> </span><span class="nv">onClickListener</span><span class="p">:</span><span class="w"> </span><span class="n">CraftDViewListener?</span><span class="p">)</span>
+<span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">ViewRenderer</span><span class="o">&lt;</span><span class="n">MyComponentRender</span><span class="p">.</span><span class="na">MyHolder</span><span class="o">&gt;</span><span class="p">(</span><span class="s">"Your Key"</span><span class="p">,</span><span class="w"> </span><span class="s">"Your Identifier"</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 
 <span class="w">     </span><span class="kd">inner</span><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nc">MyHolder</span><span class="p">(</span><span class="kd">val</span><span class="w"> </span><span class="nv">anyView</span><span class="p">:</span><span class="w"> </span><span class="n">AnyView</span><span class="p">)</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">RecyclerView</span><span class="p">.</span><span class="na">ViewHolder</span><span class="p">(</span><span class="n">anyView</span><span class="p">)</span>
 
@@ -879,12 +879,12 @@
 <p class="admonition-title">Your component must have three properties</p>
 <p>Your json must to have at least two parameters key and value that are respective of your object for example:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">   </span><span class="nt">&quot;data&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">   </span><span class="nt">"data"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">        </span><span class="p">{</span>
-<span class="w">            </span><span class="nt">&quot;key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;MyDynamicView&quot;</span><span class="p">,</span>
-<span class="w">            </span><span class="nt">&quot;value&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">                </span><span class="nt">&quot;text&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Any&quot;</span><span class="p">,</span>
-<span class="w">                </span><span class="nt">&quot;textColor&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Any&quot;</span>
+<span class="w">            </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"MyDynamicView"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Any"</span><span class="p">,</span>
+<span class="w">                </span><span class="nt">"textColor"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Any"</span>
 <span class="w">            </span><span class="p">}</span>
 <span class="w">        </span><span class="p">}</span>
 <span class="w">    </span><span class="p">]</span>
@@ -897,12 +897,12 @@
 <p><code>CraftDImage</code> is a built-in component for rendering remote images via Server Driven UI. The <code>CraftDImageComponentRender</code> accepts an injected <code>imageLoader</code> lambda so the consuming app picks the image library.</p>
 <h3 id="json-payload">JSON payload<a class="headerlink" href="#json-payload" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;key&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;CraftDImage&quot;</span><span class="p">,</span>
-<span class="w">  </span><span class="nt">&quot;value&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://example.com/photo.jpg&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;contentDescription&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;A description for accessibility&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="nt">&quot;actionProperties&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">      </span><span class="nt">&quot;deeplink&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;myapp://detail/1&quot;</span>
+<span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CraftDImage"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/photo.jpg"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"contentDescription"</span><span class="p">:</span><span class="w"> </span><span class="s2">"A description for accessibility"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"actionProperties"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"deeplink"</span><span class="p">:</span><span class="w"> </span><span class="s2">"myapp://detail/1"</span>
 <span class="w">    </span><span class="p">}</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
