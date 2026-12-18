@@ -83,3 +83,10 @@ class ButtonProperties {
             });
           }
 ```
+### Builder registration
+
+Use `CraftDBuilderManager().add([customBuilder])` to install or replace a
+builder by key. Lookup does not mutate the registry, and unknown keys share
+one empty builder. The legacy `customBuilders` map is still supported and
+takes precedence over `add`; removing an override restores the registration
+underneath it. Builder key constants are immutable.

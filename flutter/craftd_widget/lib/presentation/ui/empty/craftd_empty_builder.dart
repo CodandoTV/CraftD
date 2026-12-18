@@ -5,7 +5,7 @@ import '../../craftd_view_listener.dart';
 import 'craftd_empty.dart';
 
 class CraftDEmptyBuilder extends CraftDBuilder<EmptyProperties> {
-  CraftDEmptyBuilder() : super(key: keyBuilder);
+  const CraftDEmptyBuilder() : super(key: keyBuilder);
 
   @override
   Widget craft(EmptyProperties model, CraftDViewListener listener) {
@@ -16,5 +16,6 @@ class CraftDEmptyBuilder extends CraftDBuilder<EmptyProperties> {
   EmptyProperties fromJson(properties) {
     return const EmptyProperties();
   }
-  static String keyBuilder = 'CraftDEmpty';
+
+  static const String keyBuilder = 'CraftDEmpty';
 }

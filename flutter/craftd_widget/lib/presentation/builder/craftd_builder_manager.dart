@@ -9,19 +9,19 @@ class CraftDBuilderManager {
     CraftDTextBuilder.keyBuilder: CraftDTextBuilder(),
   };
 
+  // Legacy overrides remain supported; prefer add() for new registrations.
   final Map<String, CraftDBuilder> customBuilders = {};
+
+  static const CraftDEmptyBuilder _emptyBuilder = CraftDEmptyBuilder();
 
   CraftDBuilderManager add(List<CraftDBuilder> arrayCraftDBuilder) {
     for (var it in arrayCraftDBuilder) {
       _builders[it.key] = it;
-  }
+    }
     return this;
   }
 
   CraftDBuilder getBuilder(String key) {
-    if (customBuilders.isNotEmpty) {
-      _builders.addAll(customBuilders);
-    }
-    return _builders[key] != null ? _builders[key]! : CraftDEmptyBuilder();
+    return customBuilders[key] ?? _builders[key] ?? _emptyBuilder;
   }
 }
