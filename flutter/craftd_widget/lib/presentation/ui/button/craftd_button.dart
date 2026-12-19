@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../data/model/button/button_properties.dart';
 import '../../../data/model/text/text_properties.dart';
 import '../text/craftd_text.dart';
+import '../helper/craftd_colors.dart';
 
 class CraftDButton extends StatelessWidget {
   final VoidCallback callback;
@@ -24,6 +25,10 @@ class CraftDButton extends StatelessWidget {
 
   _buildButton() {
     return ElevatedButton(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: CraftDColor.hexToColor(buttonProperties.backgroundHex),
+        foregroundColor: CraftDColor.hexToColor(buttonProperties.textColorHex),
+      ),
       onPressed: () {
         callback();
       },
@@ -33,7 +38,6 @@ class CraftDButton extends StatelessWidget {
           textColorHex: buttonProperties.textColorHex,
           textSize: buttonProperties.textSize,
           textAllCaps: buttonProperties.textAllCaps,
-          backgroundHex: buttonProperties.backgroundHex,
         ),
       ),
     );
