@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-latest # Use macOS because I generated the golden images in my macoOS
+    runs-on: macos-15 # Match the macOS major version used for the golden baselines
 
     steps:
       - name: Checkout repository
