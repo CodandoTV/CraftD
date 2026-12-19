@@ -1,4 +1,4 @@
-import 'package:flutter/src/widgets/framework.dart';
+import 'package:flutter/widgets.dart';
 import 'package:craftd_widget/data/model/text/text_properties.dart';
 
 import '../../../data/model/action/action_properties.dart';
@@ -8,7 +8,7 @@ import 'craftd_text.dart';
 
 class CraftDTextBuilder extends CraftDBuilder<TextProperties> {
   CraftDTextBuilder() : super(key: keyBuilder);
-  static String keyBuilder = 'CraftDTextView';
+  static const String keyBuilder = 'CraftDTextView';
 
   @override
   Widget craft(TextProperties model, CraftDViewListener listener) {
@@ -29,8 +29,7 @@ class CraftDTextBuilder extends CraftDBuilder<TextProperties> {
         textSize: properties['textSize'],
         textAllCaps: properties['textAllCaps'],
         backgroundHex: properties['backgroundHex'],
-        actionProperties: ActionProperties.fromJson(
-            properties[ActionProperties.key]));
+        actionProperties:
+            ActionProperties.fromJson(properties[ActionProperties.key]));
   }
-
 }
