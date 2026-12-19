@@ -83,3 +83,9 @@ class ButtonProperties {
             });
           }
 ```
+### Optional colors
+
+Missing or invalid `textColorHex` and `backgroundHex` values leave the host
+text color and transparent background unchanged. Explicit colors accept RGB
+(`#FFF`, `#FFA500`) or ARGB (`#80FFA500`); six-digit values are opaque.
+`CraftDColor.hexToColor` returns `Color?`; callers must allow a null result.
