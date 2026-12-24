@@ -67,9 +67,9 @@ When starting `/apply`, read the `platform:` field from the change's `proposal.m
 ## Available Skills
 
 Before starting any task:
-1. List all files in `ai/skills/`
+1. List all skills in `.agents/skills/`
 2. Identify which one covers the current task
-3. Read that file in full before proceeding
+3. Read its `SKILL.md` in full before proceeding
 
 Each skill file is a self-contained guide. Never skip this step — the skill may contain patterns, checklists, or constraints that are not obvious from the code alone.
 
@@ -103,7 +103,7 @@ When applying a change that adds a new Android/KMP component (detectable by the 
 - Agent Docs/Sample → documentation and sample app tasks
 
 **Round 4** — reviewer (after Round 3):
-- Agent Reviewer → reviews all produced code against the rules in `ai/skills/architecture.md`. No build — each agent already validated theirs.
+- Agent Reviewer → reviews all produced code against the rules in `.agents/skills/architecture/SKILL.md`. No build — each agent already validated theirs.
 
 Each agent runs in an isolated worktree (`isolation: "worktree"`) and validates the build before marking `[x]`.
 
