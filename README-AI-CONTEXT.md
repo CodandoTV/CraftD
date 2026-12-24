@@ -27,7 +27,7 @@ graph LR
     AG -->|references| IA
 ```
 
-## ai/ structure
+## ai/ & .agents/ structure
 
 ```
 ai/
@@ -36,14 +36,15 @@ ai/
     android.md            ← Android/KMP patterns
     ios.md                ← iOS/SwiftUI patterns
     flutter.md            ← Flutter patterns
+.agents/
   skills/
-    architecture.md       ← architectural rules and code conventions
-    compose-ui.md         ← Compose component checklist and patterns
-    android-testing.md    ← Android/KMP testing strategies
-    android-gradle-logic.md ← build-logic and version catalog
-    new-component.md      ← step-by-step for new components
-    review-pr.md          ← PR review checklist
-    run-build.md          ← how to run builds per platform
+    architecture/SKILL.md         ← architectural rules and code conventions
+    compose-ui/SKILL.md           ← Compose component checklist and patterns
+    android-testing/SKILL.md      ← Android/KMP testing strategies
+    android-gradle-logic/SKILL.md ← build-logic and version catalog
+    new-component/SKILL.md        ← step-by-step for new components
+    review-pr/SKILL.md            ← PR review checklist
+    run-build/SKILL.md            ← how to run builds per platform
 ```
 
 ## Tool-specific config

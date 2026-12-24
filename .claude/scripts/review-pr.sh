@@ -22,7 +22,7 @@ fi
 
 echo "Iniciando review do PR #$PR_NUMBER..."
 
-claude -p "Review PR #$PR_NUMBER do repositório CraftD seguindo as regras de review do CLAUDE.md. Use 'gh pr view $PR_NUMBER --json files,body,title' para ver o PR, leia os arquivos modificados, e poste um review com 'gh pr review $PR_NUMBER --comment -b \"<seu comentário>\"' cobrindo: regras arquiteturais, completude (builder registrado, onAction coberto), testes e docs." \
+claude -p "Review PR #$PR_NUMBER do repositório CraftD seguindo as regras de review do AGENTS.md. Use 'gh pr view $PR_NUMBER --json files,body,title' para ver o PR, leia os arquivos modificados, e poste um review com 'gh pr review $PR_NUMBER --comment -b \"<seu comentário>\"' cobrindo: regras arquiteturais, completude (builder registrado, onAction coberto), testes e docs." \
   --allowedTools "Bash(gh pr view:*),Bash(gh pr review:*),Bash(gh api:*),Read,Glob,Grep" \
   2>/dev/null &
 
