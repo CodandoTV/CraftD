@@ -30,7 +30,7 @@ cd android_kmp
 
 ## When to Run
 
-Per CLAUDE.md rules: **run `./gradlew build` after every task before marking `[x]`**. Never mark a task complete without a passing build.
+Per `AGENTS.md` rules: **run `./gradlew build` after every task before marking `[x]`**. Never mark a task complete without a passing build.
 
 ## Common Build Errors
 
